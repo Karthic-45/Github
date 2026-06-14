@@ -1,5 +1,4 @@
-console.log("Welcome to my world");
-
+console.log("Clg is boring");
 for(var i=0;i<5;i++){
-    console.log("Hello");
+    console.log("Helllo");
 }
